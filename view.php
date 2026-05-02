@@ -29,6 +29,9 @@ while($row = mysqli_fetch_assoc($data)){
     <td>
         <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a>
     </td>
+    <td>
+        <a href="delete.php?id=<?php echo $row['id']; ?>">Delete</a>
+    </td>
 </tr>
 
 <?php } ?>
